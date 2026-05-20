@@ -1,0 +1,22 @@
+# Python 
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+.Python 
+*.so 
+*.egg 
+*.egg-info/ 
+dist/ 
+build/ 
+venv/ 
+env/ 
+.vscode/ 
+.idea/ 
+*.ipynb 
+.ipynb_checkpoints/ 
+*.pkl 
+*.joblib 
+.env 
+.DS_Store 
+Thumbs.db 
